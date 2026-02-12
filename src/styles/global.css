@@ -1,0 +1,122 @@
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f9;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 450px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 50%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 17px;
+}
+select {
+  width: 56%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 17px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  max-width: 120px;
+}
+
+.primary-btn:hover {
+  background: #1e40af;
+}
+
+.secondary-btn {
+  background: #16a34a;
+  color: white;
+  max-width: 120px;
+
+}
+
+.secondary-btn:hover {
+  background: #15803d;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: black;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.header-row{
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    height: 50px;
+    margin-bottom: 30px;
+}
+.field {
+  margin-bottom: 12px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.input-error {
+  border: 1px solid red;
+}
+
+
+@media (max-width: 400px) {
+  .btn-row {
+    flex-direction: column;
+  }
+}
